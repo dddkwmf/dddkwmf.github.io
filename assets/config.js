@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://athletics-monkey-ide-course.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://dairy-venue-additional-creation.trycloudflare.com/api/student";
 
