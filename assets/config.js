@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://matrix-directions-air-barry.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://helen-cas-portraits-submitted.trycloudflare.com/api/student";
 
