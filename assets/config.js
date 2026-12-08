@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://coupons-airfare-sacrifice-compromise.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://explore-cincinnati-latin-group.trycloudflare.com/api/student";
 
