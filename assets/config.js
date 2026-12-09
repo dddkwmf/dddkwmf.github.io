@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://golden-acquisition-timely-ebooks.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://contractor-pillow-tabs-processor.trycloudflare.com/api/student";
 
