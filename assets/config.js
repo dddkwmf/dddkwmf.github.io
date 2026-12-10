@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://zoning-feature-roy-joan.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://roommates-expensive-awarded-fioricet.trycloudflare.com/api/student";
 
