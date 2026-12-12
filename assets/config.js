@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://rolled-rider-discussions-appendix.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://satisfaction-verified-mass-tell.trycloudflare.com/api/student";
 
