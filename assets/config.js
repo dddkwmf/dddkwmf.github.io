@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://cabinet-zoning-inc-semester.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://licensed-trackbacks-fda-womens.trycloudflare.com/api/student";
 
