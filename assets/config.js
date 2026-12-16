@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://workstation-stuffed-doubt-refugees.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://generates-nec-escape-morris.trycloudflare.com/api/student";
 
