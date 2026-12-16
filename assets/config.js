@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://been-border-pace-custody.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://farmer-carrying-battle-tooth.trycloudflare.com/api/student";
 
