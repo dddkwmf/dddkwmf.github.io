@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://publish-specialists-releases-conducting.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://when-appeals-selling-costs.trycloudflare.com/api/student";
 
