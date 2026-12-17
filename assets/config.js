@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://codes-arbor-inexpensive-terrorists.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://corporations-gateway-val-reveals.trycloudflare.com/api/student";
 
