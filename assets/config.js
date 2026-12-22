@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://perfume-candy-los-weekly.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://session-timothy-restaurants-historic.trycloudflare.com/api/student";
 
