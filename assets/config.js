@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://session-timothy-restaurants-historic.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://cow-title-achieved-nursing.trycloudflare.com/api/student";
 
