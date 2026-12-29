@@ -1,2 +1,2 @@
-﻿window.DASHBOARD_API_URL = "https://api.trycloudflare.com/api/student";
+﻿window.DASHBOARD_API_URL = "https://nominated-society-coding-mortgage.trycloudflare.com/api/student";
 
